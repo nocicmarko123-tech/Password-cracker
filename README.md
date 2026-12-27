@@ -23,3 +23,8 @@ ATTENTION : THE PASSWORD CRACKER IS NOT FINISHED
             BUT WITH ALL SECURITY RULES, WHICH IS LIFE SAVIOUR, IS EXTREMELY DIFFICULT
             CHANCES. MORE TO SEE AT **CHANCES.MD**
 **FROM 11.8. to 25.9. no more posting**
+
+**NEW NEWS**
+FINALLY, password generator are modeling
+Stay tuned...
+
